@@ -1,4 +1,1 @@
-publice class tmp {
 
-
-}
